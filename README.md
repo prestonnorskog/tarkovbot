@@ -38,7 +38,7 @@ It scrapes the [Escape from Tarkov wiki](https://escapefromtarkov.fandom.com/wik
 
 **1. Clone the repo**
 ```bash
-git clone https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
+git clone https://github.com/prestonnorskog/tarkovbot.git
 cd YOUR_REPO_NAME
 ```
 
